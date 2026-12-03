@@ -1,0 +1,4 @@
+.content { display: none; }
+.dropdown:hover .content { display: block; }
+.dropdown { display: inline-block; }
+button { background: #333; color: white; padding: 10px; }
